@@ -1,0 +1,1609 @@
+#! <?xml version="1.0" encoding="UTF-8" ?>
+#! <WORKSPACE
+#    Command line to run this workspace:
+#        "C:\Program Files\FME\fme.exe" "C:\Users\hkretz\OneDrive - virtualcitysystems GmbH\7Masterarbeit\2UHI\tiff2geojson_geojson_geojson_geojson_Vektorisiertung.fmw"
+#          --SourceDataset_TIFF "$(FME_MF_DIR)2020\UHI\UHI_Soest_Innenstadt_Mean2020.tif"
+#          --DestDataset_GEOJSON_5 "$(FME_MF_DIR)2020\UHI_Vektor_2025_5-10.json"
+#          --DestDataset_GEOJSON_7 "$(FME_MF_DIR)2020\UHI_Vektor_2025_10-15.json"
+#          --DestDataset_GEOJSON_6 "$(FME_MF_DIR)2020\UHI_Vektor_2025_gr15.json"
+#          --DestDataset_GEOJSON "$(FME_MF_DIR)2020\UHI_Vektor_2025.json"
+#          --FME_LAUNCH_VIEWER_APP "YES"
+#    
+#!   A0_PREVIEW_IMAGE="data:image/png;base64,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"
+#!   ARCGIS_COMPATIBILITY="ARCGIS_AUTO"
+#!   ATTR_TYPE_ENCODING="SDF"
+#!   BEGIN_PYTHON=""
+#!   BEGIN_TCL=""
+#!   CATEGORY=""
+#!   DESCRIPTION=""
+#!   DESTINATION="NONE"
+#!   DESTINATION_ROUTING_FILE=""
+#!   DOC_EXTENTS="3045.86 1451.01"
+#!   DOC_TOP_LEFT="-914.131 -1262.26"
+#!   END_PYTHON=""
+#!   END_TCL=""
+#!   EXPLICIT_BOOKMARK_ORDER="false"
+#!   FME_BUILD_NUM="24831"
+#!   FME_BULK_MODE_THRESHOLD="2000"
+#!   FME_DOCUMENT_GUID="e4d9714c-bc2e-4e15-bae3-85fa5d1f3889"
+#!   FME_DOCUMENT_PRIORGUID="41d7537c-e97c-42fe-adf4-dd525600787c,a8e79494-aa12-4171-9c73-27882afe727a,2489262c-f4d8-498a-83e6-d77f335d607b,8b71153b-0dc7-46b4-9857-12d76293f1d0"
+#!   FME_GEOMETRY_HANDLING="Enhanced"
+#!   FME_IMPLICIT_CSMAP_REPROJECTION_MODE="Auto"
+#!   FME_NAMES_ENCODING="UTF-8"
+#!   FME_REPROJECTION_ENGINE="FME"
+#!   FME_SERVER_SERVICES=""
+#!   FME_STROKE_MAX_DEVIATION="0"
+#!   HISTORY=""
+#!   IGNORE_READER_FAILURE="No"
+#!   LAST_SAVE_BUILD="FME(R) 2024.2.4.0 (20250318 - Build 24831 - WIN64)"
+#!   LAST_SAVE_DATE="2026-04-20T09:36:54"
+#!   LOG_FILE=""
+#!   LOG_MAX_RECORDED_FEATURES="200"
+#!   MARKDOWN_DESCRIPTION=""
+#!   MARKDOWN_USAGE=""
+#!   MAX_LOG_FEATURES="200"
+#!   MULTI_WRITER_DATASET_ORDER="BY_ID"
+#!   PASSWORD=""
+#!   PYTHON_COMPATIBILITY="312"
+#!   REDIRECT_TERMINATORS="NONE"
+#!   SAVE_ON_PROMPT_AND_RUN="Yes"
+#!   SHOW_ANNOTATIONS="true"
+#!   SHOW_INFO_NODES="true"
+#!   SOURCE="NONE"
+#!   SOURCE_ROUTING_FILE=""
+#!   TERMINATE_REJECTED="YES"
+#!   TITLE=""
+#!   USAGE=""
+#!   USE_MARKDOWN=""
+#!   VIEW_POSITION="-1011.21 462.858"
+#!   WARN_INVALID_XFORM_PARAM="Yes"
+#!   WORKSPACE_VERSION="1"
+#!   ZOOM_SCALE="212"
+#! >
+#! <DATASETS>
+#! <DATASET
+#!   IS_SOURCE="true"
+#!   ROLE="READER"
+#!   FORMAT="TIFF"
+#!   DATASET="$(SourceDataset_TIFF)"
+#!   KEYWORD="TIFF_1"
+#!   MULTI_GEOM_ALLOWED="false"
+#!   ATTR_MAX_LENGTH="0"
+#!   ATTR_CASE="ANY"
+#!   ALLOWED_FEAT_TYPES=""
+#!   WRITE_DEFS="true"
+#!   DEFLINE_TEMPLATE=""
+#!   DEFLINE_ATTRS="true"
+#!   EXPOSABLE_ATTRS="fme_basename char(50) fme_color char(50) fme_dataset char(50) fme_feature_type char(50) fme_fill_color char(50) fme_geometry char(50) fme_primary_axis float fme_rotation float fme_secondary_axis float fme_start_angle float fme_sweep_angle float fme_text_size float fme_text_string char(50) fme_type char(50) multi_reader_full_id integer multi_reader_id integer multi_reader_keyword char(50) multi_reader_type char(50) tiff_area_or_point char(255) tiff_artist char(255) tiff_byte_order char(7) tiff_compression_method char(9) tiff_copyright char(255) tiff_datetime datetime tiff_documentname char(255) tiff_hostcomputer char(255) tiff_imagedescription char(255) tiff_interleaving_type char(3) tiff_maxsamplevalue integer tiff_minsamplevalue integer tiff_number_of_bits_per_cell decimal(1,0) tiff_photometric_interpretation char(10) tiff_pyramid_level{}.num_columns integer tiff_pyramid_level{}.num_rows integer tiff_pyramid_num_levels integer tiff_resolutionunit decimal(1,0) tiff_software char(255) tiff_subdataset_description char(255) tiff_subdataset_name char(255) tiff_type char(255) tiff_xresolution float tiff_yresolution float"
+#!   DEFLINE_PARMS=""
+#!   ATTR_INDEX_TYPES=""
+#!   ATTR_NAME_INVALID_CHARS=""
+#!   SUPPORTS_FEATURE_TYPE_FANOUT="true"
+#!   ENABLED="true"
+#!   DYNAMIC_FEATURE_TYPES_LIST_ON_MERGE="true"
+#!   DATASET_TYPE="FILEDIR"
+#!   FTTR_TYPE="LISTBOX_ENCODED"
+#!   GENERATE_FME_BUILD_NUM="24831"
+#!   COORDSYS=""
+#!   FEATURE_TYPES=""
+#!   MAX_FEATURES=""
+#!   MAX_FEATURES_PER_FEATURE_TYPE=""
+#!   MIN_FEATURES=""
+#!   START_FEATURE=""
+#! >
+#! <METAFILE_PARAMETER
+#!   NAME="ADVANCED_PARMS"
+#!   VALUE="TIFF_IN_PYRAMID_LEVEL"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="AUTO_FANOUT_ATTRIBUTE"
+#!   VALUE="fme_basename"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="FEATURE_TYPE_DEFAULT_NAME"
+#!   VALUE="Raster1"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="FEATURE_TYPE_NAME"
+#!   VALUE="Raster File"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="MIME_TYPE"
+#!   VALUE="image/tiff"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="READER_AUTO_EXPOSE"
+#!   VALUE="fme_basename char(50)"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="READER_DATASET_HINT"
+#!   VALUE="Select the TIFF file(s)"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="WRITER_DATASET_HINT"
+#!   VALUE="Specify a folder for the TIFF file"
+#! />
+#! </DATASET>
+#! <DATASET
+#!   IS_SOURCE="false"
+#!   ROLE="WRITER"
+#!   FORMAT="GEOJSON"
+#!   DATASET="$(DestDataset_GEOJSON)"
+#!   KEYWORD="GEOJSON_1"
+#!   MULTI_GEOM_ALLOWED="true"
+#!   ATTR_MAX_LENGTH="600"
+#!   ATTR_CASE="ANY"
+#!   ALLOWED_FEAT_TYPES=""
+#!   WRITE_DEFS="true"
+#!   DEFLINE_TEMPLATE=""
+#!   DEFLINE_ATTRS="true"
+#!   EXPOSABLE_ATTRS="fme_basename string fme_color string fme_dataset string fme_feature_type string fme_fill_color string fme_geometry string fme_primary_axis float fme_rotation float fme_secondary_axis float fme_start_angle float fme_sweep_angle float fme_text_size float fme_text_string string fme_type string"
+#!   DEFLINE_PARMS=""
+#!   ATTR_INDEX_TYPES=""
+#!   ATTR_NAME_INVALID_CHARS=""
+#!   SUPPORTS_FEATURE_TYPE_FANOUT="true"
+#!   ENABLED="true"
+#!   DYNAMIC_FEATURE_TYPES_LIST_ON_MERGE="true"
+#!   DATASET_TYPE="FILE"
+#!   FTTR_TYPE=""
+#!   GENERATE_FME_BUILD_NUM="24831"
+#!   COORDSYS=""
+#!   FANOUT_EXPRESSION=""
+#!   FANOUT_GROUP="NO"
+#! >
+#! <METAFILE_PARAMETER
+#!   NAME="MIME_TYPE"
+#!   VALUE="application/geo+json ADD_DISPOSITION"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="READER_DATASET_HINT"
+#!   VALUE="Select the GeoJSON file(s) or type the GeoJSON URL"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="WRITER_DATASET_HINT"
+#!   VALUE="Specify a name for the GeoJSON file"
+#! />
+#! </DATASET>
+#! <DATASET
+#!   IS_SOURCE="false"
+#!   ROLE="WRITER"
+#!   FORMAT="GEOJSON"
+#!   DATASET="$(DestDataset_GEOJSON_5)"
+#!   KEYWORD="GEOJSON_2"
+#!   MULTI_GEOM_ALLOWED="true"
+#!   ATTR_MAX_LENGTH="600"
+#!   ATTR_CASE="ANY"
+#!   ALLOWED_FEAT_TYPES=""
+#!   WRITE_DEFS="true"
+#!   DEFLINE_TEMPLATE=""
+#!   DEFLINE_ATTRS="true"
+#!   EXPOSABLE_ATTRS="fme_basename string fme_color string fme_dataset string fme_feature_type string fme_fill_color string fme_geometry string fme_primary_axis float fme_rotation float fme_secondary_axis float fme_start_angle float fme_sweep_angle float fme_text_size float fme_text_string string fme_type string"
+#!   DEFLINE_PARMS=""
+#!   ATTR_INDEX_TYPES=""
+#!   ATTR_NAME_INVALID_CHARS=""
+#!   SUPPORTS_FEATURE_TYPE_FANOUT="true"
+#!   ENABLED="true"
+#!   DYNAMIC_FEATURE_TYPES_LIST_ON_MERGE="true"
+#!   DATASET_TYPE="FILE"
+#!   FTTR_TYPE=""
+#!   GENERATE_FME_BUILD_NUM="24831"
+#!   COORDSYS=""
+#!   FANOUT_EXPRESSION=""
+#!   FANOUT_GROUP="NO"
+#! >
+#! <METAFILE_PARAMETER
+#!   NAME="MIME_TYPE"
+#!   VALUE="application/geo+json ADD_DISPOSITION"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="READER_DATASET_HINT"
+#!   VALUE="Select the GeoJSON file(s) or type the GeoJSON URL"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="WRITER_DATASET_HINT"
+#!   VALUE="Specify a name for the GeoJSON file"
+#! />
+#! </DATASET>
+#! <DATASET
+#!   IS_SOURCE="false"
+#!   ROLE="WRITER"
+#!   FORMAT="GEOJSON"
+#!   DATASET="$(DestDataset_GEOJSON_7)"
+#!   KEYWORD="GEOJSON_3"
+#!   MULTI_GEOM_ALLOWED="true"
+#!   ATTR_MAX_LENGTH="600"
+#!   ATTR_CASE="ANY"
+#!   ALLOWED_FEAT_TYPES=""
+#!   WRITE_DEFS="true"
+#!   DEFLINE_TEMPLATE=""
+#!   DEFLINE_ATTRS="true"
+#!   EXPOSABLE_ATTRS="fme_basename string fme_color string fme_dataset string fme_feature_type string fme_fill_color string fme_geometry string fme_primary_axis float fme_rotation float fme_secondary_axis float fme_start_angle float fme_sweep_angle float fme_text_size float fme_text_string string fme_type string"
+#!   DEFLINE_PARMS=""
+#!   ATTR_INDEX_TYPES=""
+#!   ATTR_NAME_INVALID_CHARS=""
+#!   SUPPORTS_FEATURE_TYPE_FANOUT="true"
+#!   ENABLED="true"
+#!   DYNAMIC_FEATURE_TYPES_LIST_ON_MERGE="true"
+#!   DATASET_TYPE="FILE"
+#!   FTTR_TYPE=""
+#!   GENERATE_FME_BUILD_NUM="24831"
+#!   COORDSYS=""
+#!   FANOUT_EXPRESSION=""
+#!   FANOUT_GROUP="NO"
+#! >
+#! <METAFILE_PARAMETER
+#!   NAME="MIME_TYPE"
+#!   VALUE="application/geo+json ADD_DISPOSITION"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="READER_DATASET_HINT"
+#!   VALUE="Select the GeoJSON file(s) or type the GeoJSON URL"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="WRITER_DATASET_HINT"
+#!   VALUE="Specify a name for the GeoJSON file"
+#! />
+#! </DATASET>
+#! <DATASET
+#!   IS_SOURCE="false"
+#!   ROLE="WRITER"
+#!   FORMAT="GEOJSON"
+#!   DATASET="$(DestDataset_GEOJSON_6)"
+#!   KEYWORD="GEOJSON_4"
+#!   MULTI_GEOM_ALLOWED="true"
+#!   ATTR_MAX_LENGTH="600"
+#!   ATTR_CASE="ANY"
+#!   ALLOWED_FEAT_TYPES=""
+#!   WRITE_DEFS="true"
+#!   DEFLINE_TEMPLATE=""
+#!   DEFLINE_ATTRS="true"
+#!   EXPOSABLE_ATTRS="fme_basename string fme_color string fme_dataset string fme_feature_type string fme_fill_color string fme_geometry string fme_primary_axis float fme_rotation float fme_secondary_axis float fme_start_angle float fme_sweep_angle float fme_text_size float fme_text_string string fme_type string"
+#!   DEFLINE_PARMS=""
+#!   ATTR_INDEX_TYPES=""
+#!   ATTR_NAME_INVALID_CHARS=""
+#!   SUPPORTS_FEATURE_TYPE_FANOUT="true"
+#!   ENABLED="true"
+#!   DYNAMIC_FEATURE_TYPES_LIST_ON_MERGE="true"
+#!   DATASET_TYPE="FILE"
+#!   FTTR_TYPE=""
+#!   GENERATE_FME_BUILD_NUM="24831"
+#!   COORDSYS=""
+#!   FANOUT_EXPRESSION=""
+#!   FANOUT_GROUP="NO"
+#! >
+#! <METAFILE_PARAMETER
+#!   NAME="MIME_TYPE"
+#!   VALUE="application/geo+json ADD_DISPOSITION"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="READER_DATASET_HINT"
+#!   VALUE="Select the GeoJSON file(s) or type the GeoJSON URL"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="WRITER_DATASET_HINT"
+#!   VALUE="Specify a name for the GeoJSON file"
+#! />
+#! </DATASET>
+#! </DATASETS>
+#! <DATA_TYPES>
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="char(width)"
+#!   FME_TYPE="fme_varchar(width)"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="char(width)"
+#!   FME_TYPE="fme_varbinary(width)"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="char(width)"
+#!   FME_TYPE="fme_char(width)"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="char(width)"
+#!   FME_TYPE="fme_binary(width)"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="char(254)"
+#!   FME_TYPE="fme_buffer"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="char(254)"
+#!   FME_TYPE="fme_binarybuffer"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="char(254)"
+#!   FME_TYPE="fme_xml"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="char(254)"
+#!   FME_TYPE="fme_json"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="datetime"
+#!   FME_TYPE="fme_datetime"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="time"
+#!   FME_TYPE="fme_time"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="date"
+#!   FME_TYPE="fme_date"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="decimal(width,decimal)"
+#!   FME_TYPE="fme_decimal(width,decimal)"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="float"
+#!   FME_TYPE="fme_real64"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="float"
+#!   FME_TYPE="fme_real32"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="integer"
+#!   FME_TYPE="fme_int32"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="largeint"
+#!   FME_TYPE="fme_int64"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="decimal(20,0)"
+#!   FME_TYPE="fme_uint64"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="largeint"
+#!   FME_TYPE="fme_uint32"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="logical"
+#!   FME_TYPE="fme_boolean"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="smallint"
+#!   FME_TYPE="fme_int16"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="integer"
+#!   FME_TYPE="fme_uint16"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="smallint"
+#!   FME_TYPE="fme_int8"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="smallint"
+#!   FME_TYPE="fme_uint8"
+#!   FORMAT="TIFF"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_buffer"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_binarybuffer"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_xml"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_varchar(width)"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_varbinary(width)"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="boolean"
+#!   FME_TYPE="fme_boolean"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_char(width)"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_binary(width)"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_datetime"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_time"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_date"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="float"
+#!   FME_TYPE="fme_real64"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="float"
+#!   FME_TYPE="fme_real32"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="int"
+#!   FME_TYPE="fme_int64"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_uint64"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="int"
+#!   FME_TYPE="fme_int32"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="int"
+#!   FME_TYPE="fme_uint32"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="int"
+#!   FME_TYPE="fme_int16"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="int"
+#!   FME_TYPE="fme_uint16"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="int"
+#!   FME_TYPE="fme_int8"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="int"
+#!   FME_TYPE="fme_uint8"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="string"
+#!   FME_TYPE="fme_decimal(width,decimal)"
+#!   FORMAT="GEOJSON"
+#! />
+#! <DATA_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json"
+#!   FME_TYPE="fme_json"
+#!   FORMAT="GEOJSON"
+#! />
+#! </DATA_TYPES>
+#! <GEOM_TYPES>
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="tiff_raster"
+#!   FME_TYPE="fme_raster"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="tiff_none"
+#!   FME_TYPE="fme_no_geom"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_point"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_text"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_line"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_arc"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_area"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_ellipse"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_rectangle"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_rounded_rectangle"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_no_geom"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_surface"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_solid"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_point_cloud"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="fme_no_map"
+#!   FME_TYPE="fme_voxel_grid"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="true"
+#!   FORMAT_TYPE="tiff_none"
+#!   FME_TYPE="fme_collection"
+#!   FORMAT="TIFF"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_point"
+#!   FME_TYPE="fme_point"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_line"
+#!   FME_TYPE="fme_line"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_polygon"
+#!   FME_TYPE="fme_area"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_text"
+#!   FME_TYPE="fme_text"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_ellipse"
+#!   FME_TYPE="fme_ellipse"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_arc"
+#!   FME_TYPE="fme_arc"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_rectangle"
+#!   FME_TYPE="fme_rectangle"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_rounded_rectangle"
+#!   FME_TYPE="fme_rounded_rectangle"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_raster"
+#!   FME_TYPE="fme_raster"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_no_geom"
+#!   FME_TYPE="fme_no_geom"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_collection"
+#!   FME_TYPE="fme_collection"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_line"
+#!   FME_TYPE="fme_surface"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_line"
+#!   FME_TYPE="fme_solid"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_polygon"
+#!   FME_TYPE="fme_point_cloud"
+#!   FORMAT="GEOJSON"
+#! />
+#! <GEOM_TYPE
+#!   IS_SOURCE="false"
+#!   FORMAT_TYPE="json_polygon"
+#!   FME_TYPE="fme_voxel_grid"
+#!   FORMAT="GEOJSON"
+#! />
+#! </GEOM_TYPES>
+#! <FEATURE_TYPES>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="true"
+#!   NODE_NAME="TIFF"
+#!   FEATURE_TYPE_NAME=""
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="false"
+#!   IDENTIFIER="2"
+#!   FEAT_GEOMTYPE="tiff_raster"
+#!   POSITION="-914.13078130781287 188.75418754187538"
+#!   BOUNDING_RECT="-914.13078130781287 188.75418754187538 436 65"
+#!   ORDER="500000000000007"
+#!   COLLAPSED="true"
+#!   KEYWORD="TIFF_1"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   HIDDEN_USER_ATTRS=""
+#!   MERGE_FILTER=""
+#!   MERGE_FILTER_TYPE="FILTER_TYPE_GLOB"
+#!   MERGE_FILTER_CASE_SENSITIVE="true"
+#!   DYNAMIC_SCHEMA="false"
+#! >
+#!     <FEAT_ATTRIBUTE ATTR_NAME="fme_basename" ATTR_TYPE="char(50)"  EXPOSABLE_ATTR="true" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#! </FEATURE_TYPE>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="false"
+#!   NODE_NAME="Writer"
+#!   FEATURE_TYPE_NAME=""
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="false"
+#!   IDENTIFIER="13"
+#!   FEAT_NAMEDGEOMTYPE=""
+#!   POSITION="969.09903114656254 188.75418754187538"
+#!   BOUNDING_RECT="969.09903114656254 188.75418754187538 431 71"
+#!   ORDER="500000000000005"
+#!   COLLAPSED="false"
+#!   KEYWORD="GEOJSON_1"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   SCHEMA_ATTRIBUTE_SOURCE="0"
+#! >
+#!     <FEAT_ATTRIBUTE ATTR_NAME="fme_basename" ATTR_TYPE="string"  EXPOSABLE_ATTR="true" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="_label" ATTR_TYPE="string" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#! </FEATURE_TYPE>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="false"
+#!   NODE_NAME="Writer1"
+#!   FEATURE_TYPE_NAME=""
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="false"
+#!   IDENTIFIER="15"
+#!   FEAT_NAMEDGEOMTYPE=""
+#!   POSITION="1695.7259374156251 -488.12453124531254"
+#!   BOUNDING_RECT="1695.7259374156251 -488.12453124531254 436 65"
+#!   ORDER="500000000000000"
+#!   COLLAPSED="false"
+#!   KEYWORD="GEOJSON_2"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   SCHEMA_ATTRIBUTE_SOURCE="0"
+#! >
+#! </FEATURE_TYPE>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="false"
+#!   NODE_NAME="Writer2"
+#!   FEATURE_TYPE_NAME=""
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="false"
+#!   IDENTIFIER="17"
+#!   FEAT_NAMEDGEOMTYPE=""
+#!   POSITION="1695.7259374156251 -838.1275312753138"
+#!   BOUNDING_RECT="1695.7259374156251 -838.1275312753138 436 65"
+#!   ORDER="500000000000000"
+#!   COLLAPSED="false"
+#!   KEYWORD="GEOJSON_3"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   SCHEMA_ATTRIBUTE_SOURCE="0"
+#! >
+#! </FEATURE_TYPE>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="false"
+#!   NODE_NAME="Writer3"
+#!   FEATURE_TYPE_NAME=""
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="false"
+#!   IDENTIFIER="19"
+#!   FEAT_NAMEDGEOMTYPE=""
+#!   POSITION="1695.7259374156251 -1191.255562555627"
+#!   BOUNDING_RECT="1695.7259374156251 -1191.255562555627 436 65"
+#!   ORDER="500000000000000"
+#!   COLLAPSED="false"
+#!   KEYWORD="GEOJSON_4"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   SCHEMA_ATTRIBUTE_SOURCE="0"
+#! >
+#! </FEATURE_TYPE>
+#! </FEATURE_TYPES>
+#! <FMESERVER>
+#! <READER_DATASETS>
+#! <DATASET
+#!   NAME="TIFF_1"
+#!   OVERRIDE="-TIFF_1_DATASET"
+#!   DATASET="TIFF_1/UHI_Soest_Innenstadt_Mean2020.tif"
+#! />
+#! </READER_DATASETS>
+#! <WRITER_DATASETS>
+#! <DATASET
+#!   NAME="GEOJSON_1"
+#!   OVERRIDE="-GEOJSON_1_DATASET"
+#!   DATASET="GEOJSON_1/UHI_Vektor_2025.json"
+#! />
+#! <DATASET
+#!   NAME="GEOJSON_2"
+#!   OVERRIDE="-GEOJSON_2_DATASET"
+#!   DATASET="GEOJSON_2/UHI_Vektor_2025_5-10.json"
+#! />
+#! <DATASET
+#!   NAME="GEOJSON_3"
+#!   OVERRIDE="-GEOJSON_3_DATASET"
+#!   DATASET="GEOJSON_3/UHI_Vektor_2025_10-15.json"
+#! />
+#! <DATASET
+#!   NAME="GEOJSON_4"
+#!   OVERRIDE="-GEOJSON_4_DATASET"
+#!   DATASET="GEOJSON_4/UHI_Vektor_2025_gr15.json"
+#! />
+#! </WRITER_DATASETS>
+#! </FMESERVER>
+#! <GLOBAL_PARAMETERS>
+#! <GLOBAL_PARAMETER
+#!   GUI_LINE="GUI MULTIFILE SourceDataset_TIFF INCLUDE_WEB_BROWSER%TIFF_Files(*.tif;*.tiff;*.itiff;*.ovr)|*.tif;*.tiff;*.itiff;*.ovr|TIFF_Files(*.tif)|*.tif|TIFF_Files(*.tiff)|*.tiff|TIFF_Files(*.itiff)|*.itiff|Overview_Files(*.ovr)|*.ovr|Archive_Files(*.7z;*.7zip;*.rar;*.rvz;*.tar;*.tar.bz2;*.tar.gz;*.tgz;*.zip;*.zipx)|*.7z;*.7zip;*.rar;*.rvz;*.tar;*.tar.bz2;*.tar.gz;*.tgz;*.zip;*.zipx|Compressed_Files(*.bz2;*.gz)|*.bz2;*.gz|All_Files(*)|* Source TIFF (Tagged Image File Format) File(s):"
+#!   DEFAULT_VALUE="$(FME_MF_DIR)2020\UHI\UHI_Soest_Innenstadt_Mean2020.tif"
+#!   IS_STAND_ALONE="false"
+#! />
+#! <GLOBAL_PARAMETER
+#!   GUI_LINE="GUI FILENAME DestDataset_GEOJSON_5 GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:"
+#!   DEFAULT_VALUE="$(FME_MF_DIR)2020\UHI_Vektor_2025_5-10.json"
+#!   IS_STAND_ALONE="false"
+#! />
+#! <GLOBAL_PARAMETER
+#!   GUI_LINE="GUI FILENAME DestDataset_GEOJSON_7 GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:"
+#!   DEFAULT_VALUE="$(FME_MF_DIR)2020\UHI_Vektor_2025_10-15.json"
+#!   IS_STAND_ALONE="false"
+#! />
+#! <GLOBAL_PARAMETER
+#!   GUI_LINE="GUI FILENAME DestDataset_GEOJSON_6 GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:"
+#!   DEFAULT_VALUE="$(FME_MF_DIR)2020\UHI_Vektor_2025_gr15.json"
+#!   IS_STAND_ALONE="false"
+#! />
+#! <GLOBAL_PARAMETER
+#!   GUI_LINE="GUI FILENAME DestDataset_GEOJSON GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:"
+#!   DEFAULT_VALUE="$(FME_MF_DIR)2020\UHI_Vektor_2025.json"
+#!   IS_STAND_ALONE="false"
+#! />
+#! </GLOBAL_PARAMETERS>
+#! <USER_PARAMETERS
+#!   FORM="eyJwYXJhbWV0ZXJzIjpbeyJuYW1lIjoiU291cmNlRGF0YXNldF9USUZGIiwicHJvbXB0IjoiU291cmNlIFRJRkYgKFRhZ2dlZCBJbWFnZSBGaWxlIEZvcm1hdCkgRmlsZShzKToiLCJ2YWx1ZVR5cGUiOiJzdHJpbmciLCJyZXF1aXJlZCI6dHJ1ZSwiZGVmYXVsdFZhbHVlIjoiJChGTUVfTUZfRElSKTIwMjBcXFVISVxcVUhJX1NvZXN0X0lubmVuc3RhZHRfTWVhbjIwMjAudGlmIiwic3VwcG9ydGVkVmFsdWVUeXBlcyI6WyJnbG9iYWxQYXJhbWV0ZXIiXSwidHlwZSI6ImZpbGUiLCJzZWxlY3RNdWx0aXBsZSI6dHJ1ZSwiaXRlbXNUb1NlbGVjdCI6ImZpbGVzIiwiYWNjZXNzTW9kZSI6InJlYWQiLCJ2YWxpZGF0ZUV4aXN0ZW5jZSI6ZmFsc2UsImluY2x1ZGVXZWJCcm93c2VyIjp0cnVlLCJmaWx0ZXJzIjpbeyJkZXNjcmlwdGlvbiI6IlRJRkYgRmlsZXMiLCJmaWx0ZXIiOlsiKi50aWYiLCIqLnRpZmYiLCIqLml0aWZmIiwiKi5vdnIiXX0seyJkZXNjcmlwdGlvbiI6IlRJRkYgRmlsZXMiLCJmaWx0ZXIiOlsiKi50aWYiXX0seyJkZXNjcmlwdGlvbiI6IlRJRkYgRmlsZXMiLCJmaWx0ZXIiOlsiKi50aWZmIl19LHsiZGVzY3JpcHRpb24iOiJUSUZGIEZpbGVzIiwiZmlsdGVyIjpbIiouaXRpZmYiXX0seyJkZXNjcmlwdGlvbiI6Ik92ZXJ2aWV3IEZpbGVzIiwiZmlsdGVyIjpbIioub3ZyIl19LHsiZGVzY3JpcHRpb24iOiJBcmNoaXZlIEZpbGVzIiwiZmlsdGVyIjpbIiouN3oiLCIqLjd6aXAiLCIqLnJhciIsIioucnZ6IiwiKi50YXIiLCIqLnRhci5iejIiLCIqLnRhci5neiIsIioudGd6IiwiKi56aXAiLCIqLnppcHgiXX0seyJkZXNjcmlwdGlvbiI6IkNvbXByZXNzZWQgRmlsZXMiLCJmaWx0ZXIiOlsiKi5iejIiLCIqLmd6Il19LHsiZGVzY3JpcHRpb24iOiJBbGwgRmlsZXMiLCJmaWx0ZXIiOlsiKiJdfV19LHsibmFtZSI6IkRlc3REYXRhc2V0X0dFT0pTT05fNSIsInByb21wdCI6IkRlc3RpbmF0aW9uIEdlb0pTT04gRmlsZToiLCJ2YWx1ZVR5cGUiOiJzdHJpbmciLCJyZXF1aXJlZCI6dHJ1ZSwiZGVmYXVsdFZhbHVlIjoiJChGTUVfTUZfRElSKTIwMjBcXFVISV9WZWt0b3JfMjAyNV81LTEwLmpzb24iLCJzdXBwb3J0ZWRWYWx1ZVR5cGVzIjpbImdsb2JhbFBhcmFtZXRlciJdLCJ0eXBlIjoiZmlsZSIsInNlbGVjdE11bHRpcGxlIjpmYWxzZSwiaXRlbXNUb1NlbGVjdCI6ImZpbGVzIiwiYWNjZXNzTW9kZSI6IndyaXRlIiwidmFsaWRhdGVFeGlzdGVuY2UiOmZhbHNlLCJmaWx0ZXJzIjpbeyJkZXNjcmlwdGlvbiI6Ikdlb0pTT04gRG9jdW1lbnRzIiwiZmlsdGVyIjpbIiouanNvbiIsIiouZ2VvanNvbiJdfSx7ImRlc2NyaXB0aW9uIjoiR2VvSlNPTiBEb2N1bWVudHMiLCJmaWx0ZXIiOlsiKi5qc29uIl19LHsiZGVzY3JpcHRpb24iOiJHZW9KU09OIERvY3VtZW50cyIsImZpbHRlciI6WyIqLmdlb2pzb24iXX0seyJkZXNjcmlwdGlvbiI6IkFsbCBGaWxlcyIsImZpbHRlciI6WyIqIl19XX0seyJuYW1lIjoiRGVzdERhdGFzZXRfR0VPSlNPTl83IiwicHJvbXB0IjoiRGVzdGluYXRpb24gR2VvSlNPTiBGaWxlOiIsInZhbHVlVHlwZSI6InN0cmluZyIsInJlcXVpcmVkIjp0cnVlLCJkZWZhdWx0VmFsdWUiOiIkKEZNRV9NRl9ESVIpMjAyMFxcVUhJX1Zla3Rvcl8yMDI1XzEwLTE1Lmpzb24iLCJzdXBwb3J0ZWRWYWx1ZVR5cGVzIjpbImdsb2JhbFBhcmFtZXRlciJdLCJ0eXBlIjoiZmlsZSIsInNlbGVjdE11bHRpcGxlIjpmYWxzZSwiaXRlbXNUb1NlbGVjdCI6ImZpbGVzIiwiYWNjZXNzTW9kZSI6IndyaXRlIiwidmFsaWRhdGVFeGlzdGVuY2UiOmZhbHNlLCJmaWx0ZXJzIjpbeyJkZXNjcmlwdGlvbiI6Ikdlb0pTT04gRG9jdW1lbnRzIiwiZmlsdGVyIjpbIiouanNvbiIsIiouZ2VvanNvbiJdfSx7ImRlc2NyaXB0aW9uIjoiR2VvSlNPTiBEb2N1bWVudHMiLCJmaWx0ZXIiOlsiKi5qc29uIl19LHsiZGVzY3JpcHRpb24iOiJHZW9KU09OIERvY3VtZW50cyIsImZpbHRlciI6WyIqLmdlb2pzb24iXX0seyJkZXNjcmlwdGlvbiI6IkFsbCBGaWxlcyIsImZpbHRlciI6WyIqIl19XX0seyJuYW1lIjoiRGVzdERhdGFzZXRfR0VPSlNPTl82IiwicHJvbXB0IjoiRGVzdGluYXRpb24gR2VvSlNPTiBGaWxlOiIsInZhbHVlVHlwZSI6InN0cmluZyIsInJlcXVpcmVkIjp0cnVlLCJkZWZhdWx0VmFsdWUiOiIkKEZNRV9NRl9ESVIpMjAyMFxcVUhJX1Zla3Rvcl8yMDI1X2dyMTUuanNvbiIsInN1cHBvcnRlZFZhbHVlVHlwZXMiOlsiZ2xvYmFsUGFyYW1ldGVyIl0sInR5cGUiOiJmaWxlIiwic2VsZWN0TXVsdGlwbGUiOmZhbHNlLCJpdGVtc1RvU2VsZWN0IjoiZmlsZXMiLCJhY2Nlc3NNb2RlIjoid3JpdGUiLCJ2YWxpZGF0ZUV4aXN0ZW5jZSI6ZmFsc2UsImZpbHRlcnMiOlt7ImRlc2NyaXB0aW9uIjoiR2VvSlNPTiBEb2N1bWVudHMiLCJmaWx0ZXIiOlsiKi5qc29uIiwiKi5nZW9qc29uIl19LHsiZGVzY3JpcHRpb24iOiJHZW9KU09OIERvY3VtZW50cyIsImZpbHRlciI6WyIqLmpzb24iXX0seyJkZXNjcmlwdGlvbiI6Ikdlb0pTT04gRG9jdW1lbnRzIiwiZmlsdGVyIjpbIiouZ2VvanNvbiJdfSx7ImRlc2NyaXB0aW9uIjoiQWxsIEZpbGVzIiwiZmlsdGVyIjpbIioiXX1dfSx7Im5hbWUiOiJEZXN0RGF0YXNldF9HRU9KU09OIiwicHJvbXB0IjoiRGVzdGluYXRpb24gR2VvSlNPTiBGaWxlOiIsInZhbHVlVHlwZSI6InN0cmluZyIsInJlcXVpcmVkIjp0cnVlLCJkZWZhdWx0VmFsdWUiOiIkKEZNRV9NRl9ESVIpMjAyMFxcVUhJX1Zla3Rvcl8yMDI1Lmpzb24iLCJzdXBwb3J0ZWRWYWx1ZVR5cGVzIjpbImdsb2JhbFBhcmFtZXRlciJdLCJ0eXBlIjoiZmlsZSIsInNlbGVjdE11bHRpcGxlIjpmYWxzZSwiaXRlbXNUb1NlbGVjdCI6ImZpbGVzIiwiYWNjZXNzTW9kZSI6IndyaXRlIiwidmFsaWRhdGVFeGlzdGVuY2UiOmZhbHNlLCJmaWx0ZXJzIjpbeyJkZXNjcmlwdGlvbiI6Ikdlb0pTT04gRG9jdW1lbnRzIiwiZmlsdGVyIjpbIiouanNvbiIsIiouZ2VvanNvbiJdfSx7ImRlc2NyaXB0aW9uIjoiR2VvSlNPTiBEb2N1bWVudHMiLCJmaWx0ZXIiOlsiKi5qc29uIl19LHsiZGVzY3JpcHRpb24iOiJHZW9KU09OIERvY3VtZW50cyIsImZpbHRlciI6WyIqLmdlb2pzb24iXX0seyJkZXNjcmlwdGlvbiI6IkFsbCBGaWxlcyIsImZpbHRlciI6WyIqIl19XX1dfQ=="
+#! >
+#! <PARAMETER_INFO>
+#!     <INFO NAME="SourceDataset_TIFF" 
+#!   DEFAULT_VALUE="$(FME_MF_DIR)2020\UHI\UHI_Soest_Innenstadt_Mean2020.tif"
+#!   SCOPE="DEPENDENT"
+#!   GENERATED_GUI_LINE="true"
+#!   GUI_LINE="GUI MULTIFILE SourceDataset_TIFF INCLUDE_WEB_BROWSER%TIFF_Files(*.tif;*.tiff;*.itiff;*.ovr)|*.tif;*.tiff;*.itiff;*.ovr|TIFF_Files(*.tif)|*.tif|TIFF_Files(*.tiff)|*.tiff|TIFF_Files(*.itiff)|*.itiff|Overview_Files(*.ovr)|*.ovr|Archive_Files(*.7z;*.7zip;*.rar;*.rvz;*.tar;*.tar.bz2;*.tar.gz;*.tgz;*.zip;*.zipx)|*.7z;*.7zip;*.rar;*.rvz;*.tar;*.tar.bz2;*.tar.gz;*.tgz;*.zip;*.zipx|Compressed_Files(*.bz2;*.gz)|*.bz2;*.gz|All_Files(*)|* Source TIFF (Tagged Image File Format) File(s):"
+#! />
+#!     <INFO NAME="DestDataset_GEOJSON_5" 
+#!   DEFAULT_VALUE="$(FME_MF_DIR)2020\UHI_Vektor_2025_5-10.json"
+#!   SCOPE="DEPENDENT"
+#!   GENERATED_GUI_LINE="true"
+#!   GUI_LINE="GUI FILENAME DestDataset_GEOJSON_5 GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:"
+#! />
+#!     <INFO NAME="DestDataset_GEOJSON_7" 
+#!   DEFAULT_VALUE="$(FME_MF_DIR)2020\UHI_Vektor_2025_10-15.json"
+#!   SCOPE="DEPENDENT"
+#!   GENERATED_GUI_LINE="true"
+#!   GUI_LINE="GUI FILENAME DestDataset_GEOJSON_7 GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:"
+#! />
+#!     <INFO NAME="DestDataset_GEOJSON_6" 
+#!   DEFAULT_VALUE="$(FME_MF_DIR)2020\UHI_Vektor_2025_gr15.json"
+#!   SCOPE="DEPENDENT"
+#!   GENERATED_GUI_LINE="true"
+#!   GUI_LINE="GUI FILENAME DestDataset_GEOJSON_6 GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:"
+#! />
+#!     <INFO NAME="DestDataset_GEOJSON" 
+#!   DEFAULT_VALUE="$(FME_MF_DIR)2020\UHI_Vektor_2025.json"
+#!   SCOPE="DEPENDENT"
+#!   GENERATED_GUI_LINE="true"
+#!   GUI_LINE="GUI FILENAME DestDataset_GEOJSON GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:"
+#! />
+#! </PARAMETER_INFO>
+#! </USER_PARAMETERS>
+#! <COMMENTS>
+#! </COMMENTS>
+#! <CONSTANTS>
+#! </CONSTANTS>
+#! <BOOKMARKS>
+#! </BOOKMARKS>
+#! <TRANSFORMERS>
+#! <TRANSFORMER
+#!   IDENTIFIER="3"
+#!   TYPE="RasterExpressionEvaluator"
+#!   VERSION="3"
+#!   POSITION="-362.50562505625049 188.75418754187538"
+#!   BOUNDING_RECT="-362.50562505625049 188.75418754187538 557.9375 65"
+#!   ORDER="500000000000001"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   LAST_PARM_EDIT="24831"
+#! >
+#!     <OUTPUT_FEAT NAME="RESULT"/>
+#!     <XFORM_ATTR ATTR_NAME="fme_basename" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <OUTPUT_FEAT NAME="&lt;REJECTED&gt;"/>
+#!     <FEAT_COLLAPSED COLLAPSED="1"/>
+#!     <XFORM_ATTR ATTR_NAME="fme_basename" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="fme_rejection_code" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="fme_rejection_message" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_PARM PARM_NAME="EXPRESSION_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="EXPRESSION_LIST" PARM_VALUE="UINT8 &lt;at&gt;if&lt;openparen&gt;A&lt;openbracket&gt;0&lt;closebracket&gt;&lt;lt&gt;=5&lt;comma&gt;&lt;space&gt;0&lt;comma&gt;&lt;at&gt;if&lt;openparen&gt;A&lt;openbracket&gt;0&lt;closebracket&gt;&lt;gt&gt;5&lt;space&gt;&lt;amp&gt;&lt;amp&gt;&lt;space&gt;A&lt;openbracket&gt;0&lt;closebracket&gt;&lt;space&gt;&lt;lt&gt;=&lt;space&gt;10&lt;comma&gt;&lt;space&gt;1&lt;comma&gt;&lt;at&gt;if&lt;openparen&gt;A&lt;openbracket&gt;0&lt;closebracket&gt;&lt;gt&gt;10&lt;space&gt;&lt;amp&gt;&lt;amp&gt;&lt;space&gt;A&lt;openbracket&gt;0&lt;closebracket&gt;&lt;space&gt;&lt;lt&gt;=&lt;space&gt;15&lt;comma&gt;&lt;space&gt;2&lt;comma&gt;3&lt;closeparen&gt;&lt;closeparen&gt;&lt;closeparen&gt;"/>
+#!     <XFORM_PARM PARM_NAME="GROUP_BY" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="GROUP_BY_MODE" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="GROUP_PROCESSING_GROUP" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="MODE" PARM_VALUE="One Raster"/>
+#!     <XFORM_PARM PARM_NAME="MODE_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="RasterExpressionEvaluator"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="5"
+#!   TYPE="RasterToPolygonCoercer"
+#!   VERSION="2"
+#!   POSITION="326.68218744687454 188.75418754187538"
+#!   BOUNDING_RECT="326.68218744687454 188.75418754187538 509.546875 65"
+#!   ORDER="500000000000002"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   LAST_PARM_EDIT="24831"
+#! >
+#!     <OUTPUT_FEAT NAME="POLYGONS"/>
+#!     <XFORM_ATTR ATTR_NAME="fme_basename" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="_label" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <OUTPUT_FEAT NAME="&lt;REJECTED&gt;"/>
+#!     <FEAT_COLLAPSED COLLAPSED="1"/>
+#!     <XFORM_ATTR ATTR_NAME="fme_rejection_code" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="fme_rejection_message" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_PARM PARM_NAME="EXTRACT_NODATA" PARM_VALUE="No"/>
+#!     <XFORM_PARM PARM_NAME="LABEL_ATTRIBUTE" PARM_VALUE="_label"/>
+#!     <XFORM_PARM PARM_NAME="OAN_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="PARAMETERS_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="PRESERVE_ATTRIBUTES_LOOKUP" PARM_VALUE="YES"/>
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="RasterToPolygonCoercer"/>
+#!     <XFORM_PARM PARM_NAME="EXTRACT_NODATA_LOOKUP" PARM_IS_LOOKUP="true" PARM_VALUE="No"/>
+#!     <XFORM_PARM PARM_NAME="PRESERVE_ATTRIBUTES" PARM_IS_LOOKUP="true" PARM_VALUE="Yes"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="7"
+#!   TYPE="Tester"
+#!   VERSION="4"
+#!   POSITION="1159.7259374156251 -488.12453124531254"
+#!   BOUNDING_RECT="1159.7259374156251 -488.12453124531254 431 71"
+#!   ORDER="500000000000003"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   LAST_PARM_EDIT="24831"
+#! >
+#!     <OUTPUT_FEAT NAME="PASSED"/>
+#!     <FEAT_COLLAPSED COLLAPSED="0"/>
+#!     <OUTPUT_FEAT NAME="FAILED"/>
+#!     <FEAT_COLLAPSED COLLAPSED="1"/>
+#!     <XFORM_PARM PARM_NAME="ADVANCED_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="BOOL_OP" PARM_VALUE="OR"/>
+#!     <XFORM_PARM PARM_NAME="COMPOSITE_MSG" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="COMPOSITE_TEST" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="PRESERVE_FEATURE_ORDER" PARM_VALUE="PER_OUTPUT_PORT"/>
+#!     <XFORM_PARM PARM_NAME="TEST_CLAUSE" PARM_VALUE="TEST &lt;at&gt;Value&lt;openparen&gt;_label&lt;closeparen&gt; = 1"/>
+#!     <XFORM_PARM PARM_NAME="TEST_CLAUSE_GRP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="TEST_MODE" PARM_VALUE="TEST"/>
+#!     <XFORM_PARM PARM_NAME="TEST_PREVIEW_GROUP" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="Tester:_1"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="9"
+#!   TYPE="Tester"
+#!   VERSION="4"
+#!   POSITION="1164.7259374156251 -838.1275312753138"
+#!   BOUNDING_RECT="1164.7259374156251 -838.1275312753138 431 71"
+#!   ORDER="500000000000003"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   LAST_PARM_EDIT="24831"
+#! >
+#!     <OUTPUT_FEAT NAME="PASSED"/>
+#!     <FEAT_COLLAPSED COLLAPSED="0"/>
+#!     <OUTPUT_FEAT NAME="FAILED"/>
+#!     <FEAT_COLLAPSED COLLAPSED="1"/>
+#!     <XFORM_PARM PARM_NAME="ADVANCED_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="BOOL_OP" PARM_VALUE="OR"/>
+#!     <XFORM_PARM PARM_NAME="COMPOSITE_MSG" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="COMPOSITE_TEST" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="PRESERVE_FEATURE_ORDER" PARM_VALUE="PER_OUTPUT_PORT"/>
+#!     <XFORM_PARM PARM_NAME="TEST_CLAUSE" PARM_VALUE="TEST &lt;at&gt;Value&lt;openparen&gt;_label&lt;closeparen&gt; = 2"/>
+#!     <XFORM_PARM PARM_NAME="TEST_CLAUSE_GRP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="TEST_MODE" PARM_VALUE="TEST"/>
+#!     <XFORM_PARM PARM_NAME="TEST_PREVIEW_GROUP" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="Tester:_2"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="10"
+#!   TYPE="Tester"
+#!   VERSION="4"
+#!   POSITION="1164.7259374156251 -1191.255562555627"
+#!   BOUNDING_RECT="1164.7259374156251 -1191.255562555627 431 71"
+#!   ORDER="500000000000003"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   LAST_PARM_EDIT="24831"
+#! >
+#!     <OUTPUT_FEAT NAME="PASSED"/>
+#!     <FEAT_COLLAPSED COLLAPSED="0"/>
+#!     <OUTPUT_FEAT NAME="FAILED"/>
+#!     <FEAT_COLLAPSED COLLAPSED="1"/>
+#!     <XFORM_PARM PARM_NAME="ADVANCED_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="BOOL_OP" PARM_VALUE="OR"/>
+#!     <XFORM_PARM PARM_NAME="COMPOSITE_MSG" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="COMPOSITE_TEST" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="PRESERVE_FEATURE_ORDER" PARM_VALUE="PER_OUTPUT_PORT"/>
+#!     <XFORM_PARM PARM_NAME="TEST_CLAUSE" PARM_VALUE="TEST &lt;at&gt;Value&lt;openparen&gt;_label&lt;closeparen&gt; = 3"/>
+#!     <XFORM_PARM PARM_NAME="TEST_CLAUSE_GRP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="TEST_MODE" PARM_VALUE="TEST"/>
+#!     <XFORM_PARM PARM_NAME="TEST_PREVIEW_GROUP" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="Tester:_3"/>
+#! </TRANSFORMER>
+#! </TRANSFORMERS>
+#! <FEAT_LINKS>
+#! <FEAT_LINK
+#!   IDENTIFIER="4"
+#!   SOURCE_NODE="2"
+#!   TARGET_NODE="3"
+#!   SOURCE_PORT_DESC="-1"
+#!   TARGET_PORT_DESC="fi 0 A"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.050980392156862744,0.050980392156862744,0.047058823529411764,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="6"
+#!   SOURCE_NODE="3"
+#!   TARGET_NODE="5"
+#!   SOURCE_PORT_DESC="fo 0 RESULT"
+#!   TARGET_PORT_DESC="fi 0 "
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.050980392156862744,0.050980392156862744,0.047058823529411764,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="14"
+#!   SOURCE_NODE="5"
+#!   TARGET_NODE="13"
+#!   SOURCE_PORT_DESC="fo 0 POLYGONS"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.050980392156862744,0.050980392156862744,0.047058823529411764,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="16"
+#!   SOURCE_NODE="7"
+#!   TARGET_NODE="15"
+#!   SOURCE_PORT_DESC="fo 0 PASSED"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.050980392156862744,0.050980392156862744,0.047058823529411764,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="18"
+#!   SOURCE_NODE="9"
+#!   TARGET_NODE="17"
+#!   SOURCE_PORT_DESC="fo 0 PASSED"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.050980392156862744,0.050980392156862744,0.047058823529411764,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="20"
+#!   SOURCE_NODE="10"
+#!   TARGET_NODE="19"
+#!   SOURCE_PORT_DESC="fo 0 PASSED"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.050980392156862744,0.050980392156862744,0.047058823529411764,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! </FEAT_LINKS>
+#! <BREAKPOINTS>
+#! </BREAKPOINTS>
+#! <ATTR_LINKS>
+#! </ATTR_LINKS>
+#! <SUBDOCUMENTS>
+#! </SUBDOCUMENTS>
+#! <LOOKUP_TABLES>
+#! </LOOKUP_TABLES>
+#! </WORKSPACE>
+
+FME_PYTHON_VERSION 312
+ARCGIS_COMPATIBILITY ARCGIS_AUTO
+GUI IGNORE SourceDataset_TIFF_1,TIFF_IN_USE_SEARCH_ENVELOPE_TIFF_1,TIFF_IN_SEARCH_ENVELOPE_MINX_TIFF_1,TIFF_IN_SEARCH_ENVELOPE_MINY_TIFF_1,TIFF_IN_SEARCH_ENVELOPE_MAXX_TIFF_1,TIFF_IN_SEARCH_ENVELOPE_MAXY_TIFF_1,TIFF_IN_SEARCH_ENVELOPE_COORDINATE_SYSTEM_TIFF_1,TIFF_IN_CLIP_TO_ENVELOPE_TIFF_1,TIFF_IN_TIFF_RDR_ADV_PARM_GROUP_TIFF_1,TIFF_IN_PYRAMID_LEVEL_TIFF_1,TIFF_IN_NETWORK_AUTHENTICATION_TIFF_1,DestDataset_GEOJSON_1,GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_1,GEOJSON_OUT_WRITER_CHARSET_GEOJSON_1,GEOJSON_OUT_WRITE_BOM_GEOJSON_1,GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_1,GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_1,GEOJSON_OUT_PRETTY_PRINT_GEOJSON_1,GEOJSON_OUT_INDENT_SIZE_GEOJSON_1,GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_1,GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_1,GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_1,GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_1,GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_1,GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_1,DestDataset_GEOJSON_2,GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_2,GEOJSON_OUT_WRITER_CHARSET_GEOJSON_2,GEOJSON_OUT_WRITE_BOM_GEOJSON_2,GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_2,GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_2,GEOJSON_OUT_PRETTY_PRINT_GEOJSON_2,GEOJSON_OUT_INDENT_SIZE_GEOJSON_2,GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_2,GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_2,GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_2,GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_2,GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_2,GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_2,DestDataset_GEOJSON_3,GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_3,GEOJSON_OUT_WRITER_CHARSET_GEOJSON_3,GEOJSON_OUT_WRITE_BOM_GEOJSON_3,GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_3,GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_3,GEOJSON_OUT_PRETTY_PRINT_GEOJSON_3,GEOJSON_OUT_INDENT_SIZE_GEOJSON_3,GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_3,GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_3,GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_3,GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_3,GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_3,GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_3,DestDataset_GEOJSON_4,GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_4,GEOJSON_OUT_WRITER_CHARSET_GEOJSON_4,GEOJSON_OUT_WRITE_BOM_GEOJSON_4,GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_4,GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_4,GEOJSON_OUT_PRETTY_PRINT_GEOJSON_4,GEOJSON_OUT_INDENT_SIZE_GEOJSON_4,GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_4,GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_4,GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_4,GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_4,GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_4,GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_4
+# ============================================================================
+DEFAULT_MACRO SourceDataset_TIFF $(FME_MF_DIR)2020\UHI\UHI_Soest_Innenstadt_Mean2020.tif
+
+DEFAULT_MACRO DestDataset_GEOJSON_5 $(FME_MF_DIR)2020\UHI_Vektor_2025_5-10.json
+
+DEFAULT_MACRO DestDataset_GEOJSON_7 $(FME_MF_DIR)2020\UHI_Vektor_2025_10-15.json
+
+DEFAULT_MACRO DestDataset_GEOJSON_6 $(FME_MF_DIR)2020\UHI_Vektor_2025_gr15.json
+
+DEFAULT_MACRO DestDataset_GEOJSON $(FME_MF_DIR)2020\UHI_Vektor_2025.json
+
+# ============================================================================
+INCLUDE [ if {{$(SourceDataset_TIFF$encode)} == {}} { puts_real {Parameter 'SourceDataset_TIFF' must be given a value.}; exit 1; }; ]
+INCLUDE [ if {{$(DestDataset_GEOJSON_5$encode)} == {}} { puts_real {Parameter 'DestDataset_GEOJSON_5' must be given a value.}; exit 1; }; ]
+INCLUDE [ if {{$(DestDataset_GEOJSON_7$encode)} == {}} { puts_real {Parameter 'DestDataset_GEOJSON_7' must be given a value.}; exit 1; }; ]
+INCLUDE [ if {{$(DestDataset_GEOJSON_6$encode)} == {}} { puts_real {Parameter 'DestDataset_GEOJSON_6' must be given a value.}; exit 1; }; ]
+INCLUDE [ if {{$(DestDataset_GEOJSON$encode)} == {}} { puts_real {Parameter 'DestDataset_GEOJSON' must be given a value.}; exit 1; }; ]
+#! START_HEADER
+#! START_WB_HEADER
+READER_TYPE MULTI_READER
+MULTI_READER_TYPE{0} TIFF
+MULTI_READER_KEYWORD{0} TIFF_1
+MULTI_READER_GEN_DIRECTIVES{0} EXPOSE_ATTRS_GROUP,,_MERGE_SCHEMAS,YES,READER_META_ATTRIBUTES,fme_dataset<space>fme_basename,TIFF_EXPOSE_FORMAT_ATTRS,,USE_SEARCH_ENVELOPE,NO,SEARCH_ENVELOPE_COORDINATE_SYSTEM,,CLIP_TO_ENVELOPE,NO,SEARCH_ENVELOPE_MINX,0,SEARCH_ENVELOPE_MAXX,0,LENIENT_READ,Yes,FEATURE_TYPE_NAME,FORMAT_NAME,SEARCH_ENVELOPE_MAXY,0,PYRAMID_LEVEL,,SEARCH_ENVELOPE_MINY,0,TIFF_RDR_ADV_PARM_GROUP,
+WRITER_TYPE MULTI_WRITER
+WRITER_KEYWORD PRIMARY_DEST
+PRIMARY_DEST_DATASET_ORDER BY_ID
+PRIMARY_DEST_FIRST_WRITER_ID 0
+PRIMARY_DEST_TYPE{0} GEOJSON
+PRIMARY_DEST_KEYWORD{0} GEOJSON_1
+PRIMARY_DEST_GEN_DIRECTIVES{0} JSONP_FUNC_NAME,,WRITE_BOM,No,DESTINATION_DATASETTYPE_VALIDATION,Yes,ADD_WRITER_NEXT_ACTION,automatic,MAX_COORDINATE_PRECISION,10,FILE_STRUCTURE,SINGLE_FEATURE_COLLECTION,INDENT_SIZE,0,PRETTY_PRINT,YES,WGS84_REPROJECTION,Yes,COUNTER_CLOCKWISE_AREAS,Yes,WRITER_CHARSET,UTF-8
+PRIMARY_DEST_TYPE{1} GEOJSON
+PRIMARY_DEST_KEYWORD{1} GEOJSON_2
+PRIMARY_DEST_GEN_DIRECTIVES{1} JSONP_FUNC_NAME,,WRITE_BOM,No,DESTINATION_DATASETTYPE_VALIDATION,Yes,ADD_WRITER_NEXT_ACTION,automatic,MAX_COORDINATE_PRECISION,10,FILE_STRUCTURE,SINGLE_FEATURE_COLLECTION,INDENT_SIZE,0,PRETTY_PRINT,YES,WGS84_REPROJECTION,Yes,COUNTER_CLOCKWISE_AREAS,Yes,WRITER_CHARSET,UTF-8
+PRIMARY_DEST_TYPE{2} GEOJSON
+PRIMARY_DEST_KEYWORD{2} GEOJSON_3
+PRIMARY_DEST_GEN_DIRECTIVES{2} JSONP_FUNC_NAME,,WRITE_BOM,No,DESTINATION_DATASETTYPE_VALIDATION,Yes,ADD_WRITER_NEXT_ACTION,automatic,MAX_COORDINATE_PRECISION,10,FILE_STRUCTURE,SINGLE_FEATURE_COLLECTION,INDENT_SIZE,0,PRETTY_PRINT,YES,WGS84_REPROJECTION,Yes,COUNTER_CLOCKWISE_AREAS,Yes,WRITER_CHARSET,UTF-8
+PRIMARY_DEST_TYPE{3} GEOJSON
+PRIMARY_DEST_KEYWORD{3} GEOJSON_4
+PRIMARY_DEST_GEN_DIRECTIVES{3} JSONP_FUNC_NAME,,WRITE_BOM,No,DESTINATION_DATASETTYPE_VALIDATION,Yes,ADD_WRITER_NEXT_ACTION,automatic,MAX_COORDINATE_PRECISION,10,FILE_STRUCTURE,SINGLE_FEATURE_COLLECTION,INDENT_SIZE,0,PRETTY_PRINT,YES,WGS84_REPROJECTION,Yes,COUNTER_CLOCKWISE_AREAS,Yes,WRITER_CHARSET,UTF-8
+#! END_WB_HEADER
+#! START_WB_HEADER
+MACRO WB_KEYWORD "TIFF_1"
+#! END_WB_HEADER
+#! START_SOURCE_HEADER TIFF TIFF_1
+# =======================================================================
+# The following GUI line prompts for a file to be used as the source TIF file.
+# The user input is stored in a macro, which is then used to define
+# the dataset to be read.
+# The dataset this mapping file was generated from was:
+#! END_SOURCE_HEADER
+#! START_WB_HEADER
+DEFAULT_MACRO SourceDataset
+INCLUDE [ if {{$(SourceDataset)} != ""} {                        \
+ puts {DEFAULT_MACRO SourceDataset_TIFF_1 $(SourceDataset)}     \
+ } ]
+#! END_WB_HEADER
+#! START_SOURCE_HEADER TIFF TIFF_1
+DEFAULT_MACRO SourceDataset_TIFF_1 $(SourceDataset_TIFF)
+GUI MULTIFILE SourceDataset_TIFF_1 TIFF_Files(*.tif;*.tiff;*.itiff;*.ovr)|*.tif;*.tiff;*.itiff;*.ovr|TIFF_Files(*.tif)|*.tif|TIFF_Files(*.tiff)|*.tiff|TIFF_Files(*.itiff)|*.itiff|Overview_Files(*.ovr)|*.ovr|All_Files(*)|* Source TIFF (Tagged Image File Format) File(s):
+DEFAULT_MACRO TIFF_IN_READER_META_ATTRIBUTES_TIFF_1 fme_dataset fme_basename
+TIFF_1_READER_META_ATTRIBUTES "$(TIFF_IN_READER_META_ATTRIBUTES_TIFF_1)"
+DEFAULT_MACRO TIFF_IN_FEATURE_TYPE_NAME_TIFF_1 FORMAT_NAME
+TIFF_1_FEATURE_TYPE_NAME "$(TIFF_IN_FEATURE_TYPE_NAME_TIFF_1)"
+DEFAULT_MACRO TIFF_IN_EXPOSE_ATTRS_GROUP_TIFF_1 
+TIFF_1_EXPOSE_ATTRS_GROUP "$(TIFF_IN_EXPOSE_ATTRS_GROUP_TIFF_1)"
+# Include this file in source setting section to add external search envelope processing
+# Zero as a default means we don't do any search -- this makes workbench happier
+DEFAULT_MACRO TIFF_IN_USE_SEARCH_ENVELOPE_TIFF_1 NO
+TIFF_1_USE_SEARCH_ENVELOPE "$(TIFF_IN_USE_SEARCH_ENVELOPE_TIFF_1)"
+GUI ACTIVEDISCLOSUREGROUP TIFF_IN_USE_SEARCH_ENVELOPE_TIFF_1 TIFF_IN_SEARCH_ENVELOPE_MINX_TIFF_1%TIFF_IN_SEARCH_ENVELOPE_MINY_TIFF_1%TIFF_IN_SEARCH_ENVELOPE_MAXX_TIFF_1%TIFF_IN_SEARCH_ENVELOPE_MAXY_TIFF_1%TIFF_IN_SEARCH_ENVELOPE_COORDINATE_SYSTEM_TIFF_1%TIFF_IN_CLIP_TO_ENVELOPE_TIFF_1%TIFF_IN_SEARCH_METHOD%TIFF_IN_SEARCH_METHOD_FILTER%TIFF_IN_SEARCH_ORDER%TIFF_IN_SEARCH_FEATURE%TIFF_IN_DUMMY_SEARCH_ENVELOPE_PARAMETER Use Search Envelope
+# ===========================================================================
+GUI LOOKUP TIFF_IN_SEARCH_ENVELOPE_MINX_TIFF_1 <Unused>,0 
+DEFAULT_MACRO TIFF_IN_SEARCH_ENVELOPE_MINX_TIFF_1 0
+TIFF_1_SEARCH_ENVELOPE "$(TIFF_IN_SEARCH_ENVELOPE_MINX_TIFF_1)"
+GUI OPTIONAL FLOAT TIFF_IN_SEARCH_ENVELOPE_MINX_TIFF_1 Minimum X:
+# ===========================================================================
+GUI LOOKUP TIFF_IN_SEARCH_ENVELOPE_MINY_TIFF_1 <Unused>,0 
+DEFAULT_MACRO TIFF_IN_SEARCH_ENVELOPE_MINY_TIFF_1 0
+TIFF_1_SEARCH_ENVELOPE "$(TIFF_IN_SEARCH_ENVELOPE_MINY_TIFF_1)"
+GUI OPTIONAL FLOAT TIFF_IN_SEARCH_ENVELOPE_MINY_TIFF_1 Minimum Y:
+# ===========================================================================
+GUI LOOKUP TIFF_IN_SEARCH_ENVELOPE_MAXX_TIFF_1 <Unused>,0 
+DEFAULT_MACRO TIFF_IN_SEARCH_ENVELOPE_MAXX_TIFF_1 0
+TIFF_1_SEARCH_ENVELOPE "$(TIFF_IN_SEARCH_ENVELOPE_MAXX_TIFF_1)"
+GUI OPTIONAL FLOAT TIFF_IN_SEARCH_ENVELOPE_MAXX_TIFF_1 Maximum X:
+# ===========================================================================
+GUI LOOKUP TIFF_IN_SEARCH_ENVELOPE_MAXY_TIFF_1 <Unused>,0 
+DEFAULT_MACRO TIFF_IN_SEARCH_ENVELOPE_MAXY_TIFF_1 0
+TIFF_1_SEARCH_ENVELOPE "$(TIFF_IN_SEARCH_ENVELOPE_MAXY_TIFF_1)"
+GUI OPTIONAL FLOAT TIFF_IN_SEARCH_ENVELOPE_MAXY_TIFF_1 Maximum Y:
+# ===========================================================================
+GUI LOOKUP TIFF_IN_SEARCH_ENVELOPE_COORDINATE_SYSTEM_TIFF_1 <Unused>, 
+DEFAULT_MACRO TIFF_IN_SEARCH_ENVELOPE_COORDINATE_SYSTEM_TIFF_1 
+TIFF_1_SEARCH_ENVELOPE "$(TIFF_IN_SEARCH_ENVELOPE_COORDINATE_SYSTEM_TIFF_1)"
+GUI OPTIONAL COORDSYS TIFF_IN_SEARCH_ENVELOPE_COORDINATE_SYSTEM_TIFF_1 Search Envelope Coordinate System:
+# ===========================================================================
+# BUG18999: We now have a soft clip to fall back on like native spatial index
+# thus we are reintroducing the clip to envelop as an option for users.
+# Defualt to soft clip as per the existing database readers we are emulating
+GUI LOOKUP TIFF_IN_CLIP_TO_ENVELOPE_TIFF_1 <Unused>,NO 
+DEFAULT_MACRO TIFF_IN_CLIP_TO_ENVELOPE_TIFF_1 NO
+TIFF_1_CLIP_TO_ENVELOPE "$(TIFF_IN_CLIP_TO_ENVELOPE_TIFF_1)"
+GUI OPTIONAL CHECKBOX TIFF_IN_CLIP_TO_ENVELOPE_TIFF_1 YES%NO Clip to Search Envelope
+DEFAULT_MACRO TIFF_IN_TIFF_RDR_ADV_PARM_GROUP_TIFF_1 
+GUI OPTIONAL DISCLOSUREGROUP TIFF_IN_TIFF_RDR_ADV_PARM_GROUP_TIFF_1 TIFF_IN_PYRAMID_LEVEL_TIFF_1 Advanced
+DEFAULT_MACRO TIFF_IN_PYRAMID_LEVEL_TIFF_1 
+TIFF_1_PYRAMID_LEVEL "$(TIFF_IN_PYRAMID_LEVEL_TIFF_1)"
+GUI OPTIONAL INTEGER TIFF_IN_PYRAMID_LEVEL_TIFF_1 Pyramid Level to Read:
+DEFAULT_MACRO TIFF_IN_LENIENT_READ_TIFF_1 Yes
+TIFF_1_LENIENT_READ "$(TIFF_IN_LENIENT_READ_TIFF_1)"
+# ===========================================================================
+DEFAULT_MACRO TIFF_IN_NETWORK_AUTHENTICATION_TIFF_1 
+TIFF_1_NETWORK_AUTHENTICATION "$(TIFF_IN_NETWORK_AUTHENTICATION_TIFF_1)"
+GUI OPTIONAL AUTHENTICATOR TIFF_IN_NETWORK_AUTHENTICATION_TIFF_1 CONTAINER%GROUP%CONTAINER_TITLE%"Network Authentication"%PROMPT_TYPE%NETWORK Network Authentication
+# ============================================================================
+DEFAULT_MACRO TIFF_IN_ATTRIBUTE_READING_TIFF_1 ALL
+TIFF_1_ATTRIBUTE_READING "$(TIFF_IN_ATTRIBUTE_READING_TIFF_1)"
+# ============================================================================
+TIFF_1_GENERATE_FME_BUILD_NUM 24831
+TIFF_1_DATASET "$(SourceDataset_TIFF_1)"
+#! END_SOURCE_HEADER
+#! START_WB_HEADER
+MACRO WB_KEYWORD "GEOJSON_1"
+#! END_WB_HEADER
+#! START_DEST_HEADER GEOJSON GEOJSON_1
+#! END_DEST_HEADER
+#! START_WB_HEADER
+DEFAULT_MACRO DestDataset
+INCLUDE [ if {"$(DestDataset)" != ""} {                          \
+ puts {DEFAULT_MACRO DestDataset_GEOJSON_1 $(DestDataset)}         \
+ } ]
+#! END_WB_HEADER
+#! START_DEST_HEADER GEOJSON GEOJSON_1
+DEFAULT_MACRO DestDataset_GEOJSON_1 $(DestDataset_GEOJSON)
+GUI FILENAME DestDataset_GEOJSON_1 GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_1 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_1 GEOJSON_OUT_WRITER_CHARSET_GEOJSON_1%GEOJSON_OUT_WRITE_BOM_GEOJSON_1%GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_1 Writer Parameters
+DEFAULT_MACRO GEOJSON_OUT_WRITER_CHARSET_GEOJSON_1 UTF-8
+GEOJSON_1_WRITER_CHARSET "$(GEOJSON_OUT_WRITER_CHARSET_GEOJSON_1)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WRITER_CHARSET_GEOJSON_1 UTF-8,UTF-8%UTF-16,UTF-16%UTF-16BE,UTF-16BE%UTF-16LE,UTF-16LE%UTF-32,UTF-32%UTF-32BE,UTF-32BE%UTF-32LE,UTF-32LE Output Character Set:
+DEFAULT_MACRO GEOJSON_OUT_WRITE_BOM_GEOJSON_1 No
+GEOJSON_1_WRITE_BOM "$(GEOJSON_OUT_WRITE_BOM_GEOJSON_1)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WRITE_BOM_GEOJSON_1 Yes,Yes%No,No Byte Order Marker:
+DEFAULT_MACRO GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_1 SINGLE_FEATURE_COLLECTION
+GEOJSON_1_FILE_STRUCTURE "$(GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_1)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_1 Single<space>FeatureCollection<space>object<space>containing<space>all<space>features,SINGLE_FEATURE_COLLECTION%Array<space>of<space>FeatureCollection<space>objects<space>-<space>one<space>per<space>feature<space>type,ARRAY_OF_FEATURE_COLLECTIONS%Object<space>with<space>feature<space>type<space>names<space>as<space>keys<comma><space>FeatureCollection<space>objects<space>as<space>values,OBJECT_WITH_FEATURE_TYPE_KEYS File Structure:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_1 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_1 GEOJSON_OUT_PRETTY_PRINT_GEOJSON_1%GEOJSON_OUT_INDENT_SIZE_GEOJSON_1%GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_1 Formatting Parameters
+DEFAULT_MACRO GEOJSON_OUT_PRETTY_PRINT_GEOJSON_1 YES
+GEOJSON_1_PRETTY_PRINT "$(GEOJSON_OUT_PRETTY_PRINT_GEOJSON_1)"
+GUI ACTIVECHOICE_LOOKUP GEOJSON_OUT_PRETTY_PRINT_GEOJSON_1 Pretty<space>Print,YES%Linear,NO,GEOJSON_OUT_INDENT_SIZE_GEOJSON_1 Formatting Type:
+DEFAULT_MACRO GEOJSON_OUT_INDENT_SIZE_GEOJSON_1 0
+GEOJSON_1_INDENT_SIZE "$(GEOJSON_OUT_INDENT_SIZE_GEOJSON_1)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_INDENT_SIZE_GEOJSON_1 Tabs,0%1<space>space,1%2<space>spaces,2%3<space>spaces,3%4<space>spaces,4%5<space>spaces,5%6<space>spaces,6%7<space>spaces,7%8<space>spaces,8 Indent Size:
+DEFAULT_MACRO GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_1 10
+GEOJSON_1_MAX_COORDINATE_PRECISION "$(GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_1)"
+GUI RANGE_SLIDER GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_1 1%15%0%ON Coordinate Precision (Maximum Number of Fractional Digits):
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_1 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_1 GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_1%GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_1 Geometry
+DEFAULT_MACRO GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_1 Yes
+GEOJSON_1_COUNTER_CLOCKWISE_AREAS "$(GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_1)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_1 Yes,Yes%No,No Convert Areas to Counterclockwise:
+DEFAULT_MACRO GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_1 Yes
+GEOJSON_1_WGS84_REPROJECTION "$(GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_1)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_1 Yes,Yes%No,No Reproject to WGS84:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_1 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_1 GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_1 JSONP
+DEFAULT_MACRO GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_1 
+GEOJSON_1_JSONP_FUNC_NAME "$(GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_1)"
+GUI OPTIONAL TEXT GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_1 JSONP Function Name:
+# ============================================================================
+# Opt in for destination dataset type vs format type validation
+DEFAULT_MACRO GEOJSON_OUT_DESTINATION_DATASETTYPE_VALIDATION_GEOJSON_1 Yes
+GEOJSON_1_DESTINATION_DATASETTYPE_VALIDATION "$(GEOJSON_OUT_DESTINATION_DATASETTYPE_VALIDATION_GEOJSON_1)"
+# ============================================================================
+GEOJSON_1_GENERATE_FME_BUILD_NUM 24831
+GEOJSON_1_DATASET "$(DestDataset_GEOJSON_1)"
+#! END_DEST_HEADER
+#! START_WB_HEADER
+MACRO WB_KEYWORD "GEOJSON_2"
+#! END_WB_HEADER
+#! START_DEST_HEADER GEOJSON GEOJSON_2
+#! END_DEST_HEADER
+#! START_WB_HEADER
+DEFAULT_MACRO DestDataset
+INCLUDE [ if {"$(DestDataset)" != ""} {                          \
+ puts {DEFAULT_MACRO DestDataset_GEOJSON_2 $(DestDataset)}         \
+ } ]
+#! END_WB_HEADER
+#! START_DEST_HEADER GEOJSON GEOJSON_2
+DEFAULT_MACRO DestDataset_GEOJSON_2 $(DestDataset_GEOJSON_5)
+GUI FILENAME DestDataset_GEOJSON_2 GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_2 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_2 GEOJSON_OUT_WRITER_CHARSET_GEOJSON_2%GEOJSON_OUT_WRITE_BOM_GEOJSON_2%GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_2 Writer Parameters
+DEFAULT_MACRO GEOJSON_OUT_WRITER_CHARSET_GEOJSON_2 UTF-8
+GEOJSON_2_WRITER_CHARSET "$(GEOJSON_OUT_WRITER_CHARSET_GEOJSON_2)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WRITER_CHARSET_GEOJSON_2 UTF-8,UTF-8%UTF-16,UTF-16%UTF-16BE,UTF-16BE%UTF-16LE,UTF-16LE%UTF-32,UTF-32%UTF-32BE,UTF-32BE%UTF-32LE,UTF-32LE Output Character Set:
+DEFAULT_MACRO GEOJSON_OUT_WRITE_BOM_GEOJSON_2 No
+GEOJSON_2_WRITE_BOM "$(GEOJSON_OUT_WRITE_BOM_GEOJSON_2)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WRITE_BOM_GEOJSON_2 Yes,Yes%No,No Byte Order Marker:
+DEFAULT_MACRO GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_2 SINGLE_FEATURE_COLLECTION
+GEOJSON_2_FILE_STRUCTURE "$(GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_2)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_2 Single<space>FeatureCollection<space>object<space>containing<space>all<space>features,SINGLE_FEATURE_COLLECTION%Array<space>of<space>FeatureCollection<space>objects<space>-<space>one<space>per<space>feature<space>type,ARRAY_OF_FEATURE_COLLECTIONS%Object<space>with<space>feature<space>type<space>names<space>as<space>keys<comma><space>FeatureCollection<space>objects<space>as<space>values,OBJECT_WITH_FEATURE_TYPE_KEYS File Structure:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_2 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_2 GEOJSON_OUT_PRETTY_PRINT_GEOJSON_2%GEOJSON_OUT_INDENT_SIZE_GEOJSON_2%GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_2 Formatting Parameters
+DEFAULT_MACRO GEOJSON_OUT_PRETTY_PRINT_GEOJSON_2 YES
+GEOJSON_2_PRETTY_PRINT "$(GEOJSON_OUT_PRETTY_PRINT_GEOJSON_2)"
+GUI ACTIVECHOICE_LOOKUP GEOJSON_OUT_PRETTY_PRINT_GEOJSON_2 Pretty<space>Print,YES%Linear,NO,GEOJSON_OUT_INDENT_SIZE_GEOJSON_2 Formatting Type:
+DEFAULT_MACRO GEOJSON_OUT_INDENT_SIZE_GEOJSON_2 0
+GEOJSON_2_INDENT_SIZE "$(GEOJSON_OUT_INDENT_SIZE_GEOJSON_2)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_INDENT_SIZE_GEOJSON_2 Tabs,0%1<space>space,1%2<space>spaces,2%3<space>spaces,3%4<space>spaces,4%5<space>spaces,5%6<space>spaces,6%7<space>spaces,7%8<space>spaces,8 Indent Size:
+DEFAULT_MACRO GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_2 10
+GEOJSON_2_MAX_COORDINATE_PRECISION "$(GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_2)"
+GUI RANGE_SLIDER GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_2 1%15%0%ON Coordinate Precision (Maximum Number of Fractional Digits):
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_2 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_2 GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_2%GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_2 Geometry
+DEFAULT_MACRO GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_2 Yes
+GEOJSON_2_COUNTER_CLOCKWISE_AREAS "$(GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_2)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_2 Yes,Yes%No,No Convert Areas to Counterclockwise:
+DEFAULT_MACRO GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_2 Yes
+GEOJSON_2_WGS84_REPROJECTION "$(GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_2)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_2 Yes,Yes%No,No Reproject to WGS84:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_2 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_2 GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_2 JSONP
+DEFAULT_MACRO GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_2 
+GEOJSON_2_JSONP_FUNC_NAME "$(GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_2)"
+GUI OPTIONAL TEXT GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_2 JSONP Function Name:
+# ============================================================================
+# Opt in for destination dataset type vs format type validation
+DEFAULT_MACRO GEOJSON_OUT_DESTINATION_DATASETTYPE_VALIDATION_GEOJSON_2 Yes
+GEOJSON_2_DESTINATION_DATASETTYPE_VALIDATION "$(GEOJSON_OUT_DESTINATION_DATASETTYPE_VALIDATION_GEOJSON_2)"
+# ============================================================================
+GEOJSON_2_GENERATE_FME_BUILD_NUM 24831
+GEOJSON_2_DATASET "$(DestDataset_GEOJSON_2)"
+#! END_DEST_HEADER
+#! START_WB_HEADER
+MACRO WB_KEYWORD "GEOJSON_3"
+#! END_WB_HEADER
+#! START_DEST_HEADER GEOJSON GEOJSON_3
+#! END_DEST_HEADER
+#! START_WB_HEADER
+DEFAULT_MACRO DestDataset
+INCLUDE [ if {"$(DestDataset)" != ""} {                          \
+ puts {DEFAULT_MACRO DestDataset_GEOJSON_3 $(DestDataset)}         \
+ } ]
+#! END_WB_HEADER
+#! START_DEST_HEADER GEOJSON GEOJSON_3
+DEFAULT_MACRO DestDataset_GEOJSON_3 $(DestDataset_GEOJSON_7)
+GUI FILENAME DestDataset_GEOJSON_3 GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_3 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_3 GEOJSON_OUT_WRITER_CHARSET_GEOJSON_3%GEOJSON_OUT_WRITE_BOM_GEOJSON_3%GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_3 Writer Parameters
+DEFAULT_MACRO GEOJSON_OUT_WRITER_CHARSET_GEOJSON_3 UTF-8
+GEOJSON_3_WRITER_CHARSET "$(GEOJSON_OUT_WRITER_CHARSET_GEOJSON_3)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WRITER_CHARSET_GEOJSON_3 UTF-8,UTF-8%UTF-16,UTF-16%UTF-16BE,UTF-16BE%UTF-16LE,UTF-16LE%UTF-32,UTF-32%UTF-32BE,UTF-32BE%UTF-32LE,UTF-32LE Output Character Set:
+DEFAULT_MACRO GEOJSON_OUT_WRITE_BOM_GEOJSON_3 No
+GEOJSON_3_WRITE_BOM "$(GEOJSON_OUT_WRITE_BOM_GEOJSON_3)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WRITE_BOM_GEOJSON_3 Yes,Yes%No,No Byte Order Marker:
+DEFAULT_MACRO GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_3 SINGLE_FEATURE_COLLECTION
+GEOJSON_3_FILE_STRUCTURE "$(GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_3)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_3 Single<space>FeatureCollection<space>object<space>containing<space>all<space>features,SINGLE_FEATURE_COLLECTION%Array<space>of<space>FeatureCollection<space>objects<space>-<space>one<space>per<space>feature<space>type,ARRAY_OF_FEATURE_COLLECTIONS%Object<space>with<space>feature<space>type<space>names<space>as<space>keys<comma><space>FeatureCollection<space>objects<space>as<space>values,OBJECT_WITH_FEATURE_TYPE_KEYS File Structure:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_3 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_3 GEOJSON_OUT_PRETTY_PRINT_GEOJSON_3%GEOJSON_OUT_INDENT_SIZE_GEOJSON_3%GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_3 Formatting Parameters
+DEFAULT_MACRO GEOJSON_OUT_PRETTY_PRINT_GEOJSON_3 YES
+GEOJSON_3_PRETTY_PRINT "$(GEOJSON_OUT_PRETTY_PRINT_GEOJSON_3)"
+GUI ACTIVECHOICE_LOOKUP GEOJSON_OUT_PRETTY_PRINT_GEOJSON_3 Pretty<space>Print,YES%Linear,NO,GEOJSON_OUT_INDENT_SIZE_GEOJSON_3 Formatting Type:
+DEFAULT_MACRO GEOJSON_OUT_INDENT_SIZE_GEOJSON_3 0
+GEOJSON_3_INDENT_SIZE "$(GEOJSON_OUT_INDENT_SIZE_GEOJSON_3)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_INDENT_SIZE_GEOJSON_3 Tabs,0%1<space>space,1%2<space>spaces,2%3<space>spaces,3%4<space>spaces,4%5<space>spaces,5%6<space>spaces,6%7<space>spaces,7%8<space>spaces,8 Indent Size:
+DEFAULT_MACRO GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_3 10
+GEOJSON_3_MAX_COORDINATE_PRECISION "$(GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_3)"
+GUI RANGE_SLIDER GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_3 1%15%0%ON Coordinate Precision (Maximum Number of Fractional Digits):
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_3 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_3 GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_3%GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_3 Geometry
+DEFAULT_MACRO GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_3 Yes
+GEOJSON_3_COUNTER_CLOCKWISE_AREAS "$(GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_3)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_3 Yes,Yes%No,No Convert Areas to Counterclockwise:
+DEFAULT_MACRO GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_3 Yes
+GEOJSON_3_WGS84_REPROJECTION "$(GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_3)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_3 Yes,Yes%No,No Reproject to WGS84:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_3 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_3 GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_3 JSONP
+DEFAULT_MACRO GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_3 
+GEOJSON_3_JSONP_FUNC_NAME "$(GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_3)"
+GUI OPTIONAL TEXT GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_3 JSONP Function Name:
+# ============================================================================
+# Opt in for destination dataset type vs format type validation
+DEFAULT_MACRO GEOJSON_OUT_DESTINATION_DATASETTYPE_VALIDATION_GEOJSON_3 Yes
+GEOJSON_3_DESTINATION_DATASETTYPE_VALIDATION "$(GEOJSON_OUT_DESTINATION_DATASETTYPE_VALIDATION_GEOJSON_3)"
+# ============================================================================
+GEOJSON_3_GENERATE_FME_BUILD_NUM 24831
+GEOJSON_3_DATASET "$(DestDataset_GEOJSON_3)"
+#! END_DEST_HEADER
+#! START_WB_HEADER
+MACRO WB_KEYWORD "GEOJSON_4"
+#! END_WB_HEADER
+#! START_DEST_HEADER GEOJSON GEOJSON_4
+#! END_DEST_HEADER
+#! START_WB_HEADER
+DEFAULT_MACRO DestDataset
+INCLUDE [ if {"$(DestDataset)" != ""} {                          \
+ puts {DEFAULT_MACRO DestDataset_GEOJSON_4 $(DestDataset)}         \
+ } ]
+#! END_WB_HEADER
+#! START_DEST_HEADER GEOJSON GEOJSON_4
+DEFAULT_MACRO DestDataset_GEOJSON_4 $(DestDataset_GEOJSON_6)
+GUI FILENAME DestDataset_GEOJSON_4 GeoJSON_Documents(*.json;*.geojson)|*.json;*.geojson|GeoJSON_Documents(*.json)|*.json|GeoJSON_Documents(*.geojson)|*.geojson|All_Files(*)|* Destination GeoJSON File:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_4 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED1_GEOJSON_4 GEOJSON_OUT_WRITER_CHARSET_GEOJSON_4%GEOJSON_OUT_WRITE_BOM_GEOJSON_4%GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_4 Writer Parameters
+DEFAULT_MACRO GEOJSON_OUT_WRITER_CHARSET_GEOJSON_4 UTF-8
+GEOJSON_4_WRITER_CHARSET "$(GEOJSON_OUT_WRITER_CHARSET_GEOJSON_4)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WRITER_CHARSET_GEOJSON_4 UTF-8,UTF-8%UTF-16,UTF-16%UTF-16BE,UTF-16BE%UTF-16LE,UTF-16LE%UTF-32,UTF-32%UTF-32BE,UTF-32BE%UTF-32LE,UTF-32LE Output Character Set:
+DEFAULT_MACRO GEOJSON_OUT_WRITE_BOM_GEOJSON_4 No
+GEOJSON_4_WRITE_BOM "$(GEOJSON_OUT_WRITE_BOM_GEOJSON_4)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WRITE_BOM_GEOJSON_4 Yes,Yes%No,No Byte Order Marker:
+DEFAULT_MACRO GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_4 SINGLE_FEATURE_COLLECTION
+GEOJSON_4_FILE_STRUCTURE "$(GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_4)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_FILE_STRUCTURE_GEOJSON_4 Single<space>FeatureCollection<space>object<space>containing<space>all<space>features,SINGLE_FEATURE_COLLECTION%Array<space>of<space>FeatureCollection<space>objects<space>-<space>one<space>per<space>feature<space>type,ARRAY_OF_FEATURE_COLLECTIONS%Object<space>with<space>feature<space>type<space>names<space>as<space>keys<comma><space>FeatureCollection<space>objects<space>as<space>values,OBJECT_WITH_FEATURE_TYPE_KEYS File Structure:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_4 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED2_GEOJSON_4 GEOJSON_OUT_PRETTY_PRINT_GEOJSON_4%GEOJSON_OUT_INDENT_SIZE_GEOJSON_4%GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_4 Formatting Parameters
+DEFAULT_MACRO GEOJSON_OUT_PRETTY_PRINT_GEOJSON_4 YES
+GEOJSON_4_PRETTY_PRINT "$(GEOJSON_OUT_PRETTY_PRINT_GEOJSON_4)"
+GUI ACTIVECHOICE_LOOKUP GEOJSON_OUT_PRETTY_PRINT_GEOJSON_4 Pretty<space>Print,YES%Linear,NO,GEOJSON_OUT_INDENT_SIZE_GEOJSON_4 Formatting Type:
+DEFAULT_MACRO GEOJSON_OUT_INDENT_SIZE_GEOJSON_4 0
+GEOJSON_4_INDENT_SIZE "$(GEOJSON_OUT_INDENT_SIZE_GEOJSON_4)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_INDENT_SIZE_GEOJSON_4 Tabs,0%1<space>space,1%2<space>spaces,2%3<space>spaces,3%4<space>spaces,4%5<space>spaces,5%6<space>spaces,6%7<space>spaces,7%8<space>spaces,8 Indent Size:
+DEFAULT_MACRO GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_4 10
+GEOJSON_4_MAX_COORDINATE_PRECISION "$(GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_4)"
+GUI RANGE_SLIDER GEOJSON_OUT_MAX_COORDINATE_PRECISION_GEOJSON_4 1%15%0%ON Coordinate Precision (Maximum Number of Fractional Digits):
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_4 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED3_GEOJSON_4 GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_4%GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_4 Geometry
+DEFAULT_MACRO GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_4 Yes
+GEOJSON_4_COUNTER_CLOCKWISE_AREAS "$(GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_4)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_COUNTER_CLOCKWISE_AREAS_GEOJSON_4 Yes,Yes%No,No Convert Areas to Counterclockwise:
+DEFAULT_MACRO GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_4 Yes
+GEOJSON_4_WGS84_REPROJECTION "$(GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_4)"
+GUI LOOKUP_CHOICE GEOJSON_OUT_WGS84_REPROJECTION_GEOJSON_4 Yes,Yes%No,No Reproject to WGS84:
+DEFAULT_MACRO GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_4 
+GUI OPTIONAL DISCLOSUREGROUP GEOJSON_OUT_FME_GROUP_NAMED4_GEOJSON_4 GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_4 JSONP
+DEFAULT_MACRO GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_4 
+GEOJSON_4_JSONP_FUNC_NAME "$(GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_4)"
+GUI OPTIONAL TEXT GEOJSON_OUT_JSONP_FUNC_NAME_GEOJSON_4 JSONP Function Name:
+# ============================================================================
+# Opt in for destination dataset type vs format type validation
+DEFAULT_MACRO GEOJSON_OUT_DESTINATION_DATASETTYPE_VALIDATION_GEOJSON_4 Yes
+GEOJSON_4_DESTINATION_DATASETTYPE_VALIDATION "$(GEOJSON_OUT_DESTINATION_DATASETTYPE_VALIDATION_GEOJSON_4)"
+# ============================================================================
+GEOJSON_4_GENERATE_FME_BUILD_NUM 24831
+GEOJSON_4_DATASET "$(DestDataset_GEOJSON_4)"
+#! END_DEST_HEADER
+#! START_WB_HEADER
+#! END_WB_HEADER
+#! END_HEADER
+
+LOG_FILENAME "$(FME_MF_DIR)$(WORKSPACE_NAME).log"
+LOG_APPEND NO
+LOG_MAX_FEATURES 200
+LOG_MAX_RECORDED_FEATURES 200
+FME_REPROJECTION_ENGINE FME
+FME_IMPLICIT_CSMAP_REPROJECTION_MODE Auto
+FME_GEOMETRY_HANDLING Enhanced
+FME_STROKE_MAX_DEVIATION 0
+FME_NAMES_ENCODING UTF-8
+FME_BULK_MODE_THRESHOLD 2000
+LAST_SAVE_BUILD "FME 2024.2.4.0 (20250318 - Build 24831 - WIN64)"
+DEFAULT_MACRO DATASET_KEYWORD_TIFF_1 TIFF_1
+DEFAULT_MACRO DATASET_KEYWORD_GEOJSON_1 GEOJSON_1
+DEFAULT_MACRO DATASET_KEYWORD_GEOJSON_2 GEOJSON_2
+DEFAULT_MACRO DATASET_KEYWORD_GEOJSON_3 GEOJSON_3
+DEFAULT_MACRO DATASET_KEYWORD_GEOJSON_4 GEOJSON_4
+# -------------------------------------------------------------------------
+
+TIFF_1_READER_META_ATTRIBUTES fme_basename fme_feature_type
+
+# -------------------------------------------------------------------------
+
+MULTI_READER_CONTINUE_ON_READER_FAILURE No
+
+# -------------------------------------------------------------------------
+
+MACRO FME_VIEWER_APP fmedatainspector
+# -------------------------------------------------------------------------
+TIFF_1_DEF TIFF
+# -------------------------------------------------------------------------
+
+FACTORY_DEF * RoutingFactory   FACTORY_NAME "Router and Unexpected Input Remover"   COMMAND_PARM_EVALUATION SINGLE_PASS   MULTI_READER_KEYWORD $(DATASET_KEYWORD_TIFF_1)   INPUT FEATURE_TYPE *    ROUTE TIFF TIFF_1::TIFF multi_reader_keyword,$(DATASET_KEYWORD_TIFF_1) TO FME_GENERIC ::TIFF ALIAS_GEOMETRY    MERGE_INPUT Yes   OUTPUT ROUTED FEATURE_TYPE *
+TIFF_1_MERGE_DEF TIFF_1::TIFF EXACT TIFF
+# -------------------------------------------------------------------------
+
+FACTORY_DEF * TeeFactory    FACTORY_NAME "TIFF_TIFF_1 Splitter"    INPUT FEATURE_TYPE TIFF    OUTPUT FEATURE_TYPE TIFF_TIFF_1
+DEFAULT_MACRO WB_CURRENT_CONTEXT
+# -------------------------------------------------------------------------
+FACTORY_DEF {*} RasterEvaluationFactory    FACTORY_NAME { RasterExpressionEvaluator }    INPUT A FEATURE_TYPE TIFF_TIFF_1    INTERPRETATION_LIST "UINT8" EXPRESSION_LIST "<at>if<openparen>A<openbracket>0<closebracket><lt>=5<comma><space>0<comma><at>if<openparen>A<openbracket>0<closebracket><gt>5<space><amp><amp><space>A<openbracket>0<closebracket><space><lt>=<space>10<comma><space>1<comma><at>if<openparen>A<openbracket>0<closebracket><gt>10<space><amp><amp><space>A<openbracket>0<closebracket><space><lt>=<space>15<comma><space>2<comma>3<closeparen><closeparen><closeparen>"    FORCE_FLOAT_DIVISION yes    FLUSH_WHEN_GROUPS_CHANGE { <Unused> }    REJECT_INVALID_FEATURES YES    OUTPUT { RESULT FEATURE_TYPE RasterExpressionEvaluator_RESULT          }    OUTPUT { <REJECTED> FEATURE_TYPE RasterExpressionEvaluator_<REJECTED>          }
+DEFAULT_MACRO _WB_BYPASS_TERMINATION No
+FACTORY_DEF * TeeFactory FACTORY_NAME RasterExpressionEvaluator_<Rejected> INPUT FEATURE_TYPE RasterExpressionEvaluator_<REJECTED>  NO_LOGGING   OUTPUT FAILED FEATURE_TYPE * @Abort(ENCODED, RasterExpressionEvaluator<space>output<space>a<space><lt>Rejected<gt><space>feature.<space><space>To<space>continue<space>translation<space>when<space>features<space>are<space>rejected<comma><space>change<space><apos>Workspace<space>Parameters<apos><space><gt><space>Translation<space><gt><space><apos>Rejected<space>Feature<space>Handling<apos><space>to<space><apos>Continue<space>Translation<apos>)
+# -------------------------------------------------------------------------
+FACTORY_DEF {*} RasterSegmentationFactory    FACTORY_NAME { RasterToPolygonCoercer }    INPUT  FEATURE_TYPE RasterExpressionEvaluator_RESULT    POLYGON_MODE UNIQUE    EXTRACT_NODATA { No }    PRESERVE_ATTRIBUTES { YES }    POLYGON_LABEL_ATTRIBUTE { "_label" }    REJECT_INVALID_FEATURES YES    OUTPUT { POLYGONS FEATURE_TYPE RasterToPolygonCoercer_POLYGONS        }    OUTPUT { <REJECTED> FEATURE_TYPE RasterToPolygonCoercer_<REJECTED>        }
+DEFAULT_MACRO _WB_BYPASS_TERMINATION No
+FACTORY_DEF * TeeFactory FACTORY_NAME RasterToPolygonCoercer_<Rejected> INPUT FEATURE_TYPE RasterToPolygonCoercer_<REJECTED>  NO_LOGGING   OUTPUT FAILED FEATURE_TYPE * @Abort(ENCODED, RasterToPolygonCoercer<space>output<space>a<space><lt>Rejected<gt><space>feature.<space><space>To<space>continue<space>translation<space>when<space>features<space>are<space>rejected<comma><space>change<space><apos>Workspace<space>Parameters<apos><space><gt><space>Translation<space><gt><space><apos>Rejected<space>Feature<space>Handling<apos><space>to<space><apos>Continue<space>Translation<apos>)
+# -------------------------------------------------------------------------
+
+FACTORY_DEF * RoutingFactory FACTORY_NAME "Destination Feature Type Routing Correlator"   COMMAND_PARM_EVALUATION SINGLE_PASS   INPUT FEATURE_TYPE *    ROUTE FME_GENERIC RasterToPolygonCoercer_POLYGONS TO GEOJSON __GO_TO_FINAL_OUTPUT_ROUTER__ multi_writer_id,0,<at>SupplyAttributes<openparen>ENCODED<comma>__wb_out_feat_type__<comma>Writer<closeparen> GEOMETRY    ROUTE FME_GENERIC Tester:_1_PASSED TO GEOJSON __GO_TO_FINAL_OUTPUT_ROUTER__ multi_writer_id,1,<at>SupplyAttributes<openparen>ENCODED<comma>__wb_out_feat_type__<comma>Writer1<closeparen> GEOMETRY    ROUTE FME_GENERIC Tester:_3_PASSED TO GEOJSON __GO_TO_FINAL_OUTPUT_ROUTER__ multi_writer_id,3,<at>SupplyAttributes<openparen>ENCODED<comma>__wb_out_feat_type__<comma>Writer3<closeparen> GEOMETRY    ROUTE FME_GENERIC Tester:_2_PASSED TO GEOJSON __GO_TO_FINAL_OUTPUT_ROUTER__ multi_writer_id,2,<at>SupplyAttributes<openparen>ENCODED<comma>__wb_out_feat_type__<comma>Writer2<closeparen> GEOMETRY   FEATURE_TYPE_ATTRIBUTE __wb_out_feat_type__   OUTPUT ROUTED FEATURE_TYPE *    OUTPUT NOT_ROUTED FEATURE_TYPE __nuke_me__ @Tcl2("FME_StatMessage 818059 [FME_GetAttribute fme_template_feature_type] 818060 818061 fme_warn")
+# -------------------------------------------------------------------------
+
+FACTORY_DEF * TeeFactory   FACTORY_NAME "Final Output Nuker"   INPUT FEATURE_TYPE __nuke_me__
+
+# -------------------------------------------------------------------------
+GEOJSON_1_DEF Writer   _label                       string
+# -------------------------------------------------------------------------
+GEOJSON_2_DEF Writer1
+# -------------------------------------------------------------------------
+GEOJSON_3_DEF Writer2
+# -------------------------------------------------------------------------
+GEOJSON_4_DEF Writer3
